@@ -10,7 +10,6 @@ import sys
 # Ensure src is in sys.path
 sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
-from src.stores.graphrag.graph_store import KnowledgeGraphStore
 from src.controllers.graphrag_controller import HybridGraphRAGController
 
 

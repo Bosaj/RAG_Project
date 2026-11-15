@@ -6,7 +6,8 @@ import math
 import threading
 import time
 from collections import OrderedDict
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 from src.rag_engine.contracts import (
     ChunkSpec,
