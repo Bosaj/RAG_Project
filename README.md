@@ -1,3 +1,5 @@
+**Live showcase:** <https://bosaj.github.io/RAG_Project/> (README and notebooks rendered on GitHub Pages)
+
 [![CI & Observability](https://img.shields.io/badge/CI%2FCD-Passing-success?logo=githubactions&logoColor=white)](https://github.com/Bosaj/RAG_Project/actions)
 [![SLSA Attestation](https://img.shields.io/badge/SLSA%20Level%203-Attested-blue?logo=githubactions&logoColor=white)](https://github.com/Bosaj/RAG_Project/attestations)
 [![GHCR Container](https://img.shields.io/badge/GHCR-ghcr.io%2Fbosaj%2Frag-project-brightgreen?logo=docker&logoColor=white)](https://github.com/Bosaj?tab=packages)
